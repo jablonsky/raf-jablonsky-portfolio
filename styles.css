@@ -120,6 +120,94 @@ body {
 }
 .project-card a { color: var(--primary); font-weight: 700; text-decoration: none; }
 
+/* DoE project roadmap */
+.doe-timeline {
+  --doe-marker: 2.25rem;
+  --doe-gap: 1.5rem;
+  --doe-rail: #a6b6e9;
+  display: grid;
+  gap: var(--doe-gap);
+}
+.doe-timeline__step {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--doe-marker) minmax(0, 1fr);
+  grid-template-areas: "marker card" ". gate";
+  grid-template-rows: 1fr auto;
+  gap: .75rem;
+}
+.doe-timeline__step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset-block-start: calc(var(--doe-marker) / 2);
+  inset-inline-start: calc(var(--doe-marker) / 2 - 1px);
+  width: 2px;
+  height: calc(100% + var(--doe-gap));
+  background: var(--doe-rail);
+}
+.doe-timeline__step:last-child { row-gap: 0; }
+.doe-timeline__marker {
+  grid-area: marker;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--doe-marker);
+  height: var(--doe-marker);
+  border-radius: 50%;
+  color: #fff;
+  background: var(--ink);
+  font-weight: 800;
+}
+.doe-timeline__card { grid-area: card; }
+.doe-timeline__step--publication .doe-timeline__marker { background: #0f766e; }
+.doe-timeline__step--publication .doe-timeline__card {
+  background: #ecf9f6;
+  border-color: #a7d6cc;
+}
+.doe-timeline__gate {
+  grid-area: gate;
+  align-self: center;
+  position: relative;
+  margin: 0;
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.doe-timeline__gate span {
+  display: inline-block;
+  padding: .15rem .65rem;
+  border: 1px solid var(--doe-rail);
+  border-radius: 1rem;
+  background: var(--soft);
+}
+.doe-timeline__gate::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: calc(var(--doe-marker) / -2 - .75rem);
+  width: .55rem;
+  height: .55rem;
+  border: 2px solid var(--primary);
+  background: #fff;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+@media (min-width: 992px) {
+  .doe-timeline { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .doe-timeline__step,
+  .doe-timeline__step:last-child {
+    grid-template-areas: "marker gate" "card card";
+    grid-template-rows: var(--doe-marker) 1fr;
+    row-gap: 1rem;
+  }
+  .doe-timeline__step:not(:last-child)::before {
+    inset-inline-start: calc(var(--doe-marker) / 2);
+    width: calc(100% + var(--doe-gap));
+    height: 2px;
+  }
+  .doe-timeline__gate { justify-self: center; }
+  .doe-timeline__gate::before { content: none; }
+}
+
 .timeline { border-left: 1px solid rgba(255,255,255,0.2); padding-left: 28px; }
 .timeline-item { position: relative; padding-bottom: 30px; }
 .timeline-item::before {
