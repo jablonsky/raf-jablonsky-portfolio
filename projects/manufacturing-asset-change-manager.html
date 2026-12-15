@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manufacturing Asset & Change Manager: an independent Flask project connecting manufacturing asset records with controlled engineering change.">
+  <title>Manufacturing Asset &amp; Change Manager | Raf Jablonsky</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="f44f6cb3-d78f-4c6e-9200-2f1eda223114"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container py-2">
+      <a class="navbar-brand fw-bold" href="../index.html">Raf Jablonsky<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="../index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../profile.html">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#capabilities">Capabilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="../ot-operations.html">OT Operations</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#strategy">Strategy</a></li>
+          <li class="nav-item"><a class="nav-link" href="../docs.html">Docs</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://blog.jablonsky.co.uk/" target="_blank" rel="noopener">Blog</a></li>
+          <li class="nav-item"><a class="btn btn-primary rounded-pill px-4" href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="project-hero ecr-hero">
+    <div class="container">
+      <a class="text-white-50 text-decoration-none" href="../index.html#projects">← Back to projects</a>
+      <div class="row align-items-center g-5 mt-2">
+        <div class="col-lg-8">
+          <span class="badge rounded-pill text-bg-light mb-3">In development · Manufacturing governance</span>
+          <h1 class="display-4 fw-bold lh-1 text-white mb-4">Manufacturing Asset &amp; Change Manager</h1>
+          <p class="lead text-white-75 mb-4">MACM connects manufacturing equipment records with controlled engineering change, with optional OT network information for connected assets.</p>
+          <div class="d-flex flex-column flex-sm-row gap-3 mb-4">
+            <a class="btn btn-light btn-lg rounded-pill px-4" href="https://jablonsky.pythonanywhere.com/" target="_blank" rel="noopener">Open live MACM</a>
+            <a class="btn btn-outline-light btn-lg rounded-pill px-4" href="https://github.com/jablonsky/Manufacturing-Asset-Change-Manager" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill text-bg-dark border">Python</span>
+            <span class="badge rounded-pill text-bg-dark border">Flask</span>
+            <span class="badge rounded-pill text-bg-dark border">SQLite</span>
+            <span class="badge rounded-pill text-bg-dark border">Bootstrap</span>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="profile-card shadow-lg">
+            <h2 class="h5">Manufacturing records</h2>
+            <p class="text-secondary mb-2">Asset register</p>
+            <p class="text-secondary mb-2">Engineering change requests</p>
+            <p class="text-secondary mb-0">Review and verification evidence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <article class="docs-card docs-content p-4 p-lg-5">
+            <p class="section-label">Independent project</p>
+            <h2>Asset records and engineering change</h2>
+            <p class="fs-5">MACM brings together the asset register and engineering change workflow developed in the earlier OT Inventory and ECR prototypes. Proposed work remains separate from the installed asset record.</p>
+            <hr class="my-5">
+            <h2>Current capabilities</h2>
+            <ul>
+              <li>Maintain equipment records by manufacturing cell and location with role-based access.</li>
+              <li>Record optional IP addressing, VLAN, Purdue level, security zone and connection purpose for connected equipment.</li>
+              <li>Link affected assets to change requests and filter requests by asset or current cell.</li>
+              <li>Review changes through approval and status workflows with evidence, audit history and reports.</li>
+            </ul>
+            <hr class="my-5">
+            <h2>Development roadmap</h2>
+            <p>The first planned demonstration follows a fictional actuator line through equipment commissioning and a simulated pilot batch. Asset registration and ECR links are in place. Commissioning evidence, verified updates to installed records and the pilot-batch workflow remain in development.</p>
+            <p class="text-secondary">MACM does not connect to, configure or monitor equipment. The source repository currently requires GitHub access.</p>
+            <div class="contact-panel text-center mt-5">
+              <p class="section-label">Project links</p>
+              <h2 class="section-title mx-auto">Explore MACM</h2>
+              <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+                <a class="btn btn-primary rounded-pill px-4" href="https://jablonsky.pythonanywhere.com/" target="_blank" rel="noopener">Open live MACM</a>
+                <a class="btn btn-outline-dark rounded-pill px-4" href="https://github.com/jablonsky/Manufacturing-Asset-Change-Manager" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 text-secondary small">
+      <span>© 2026 Raf Jablonsky Portfolio</span>
+      <a class="text-secondary" href="../index.html">Back to homepage</a>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑ Top</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>
